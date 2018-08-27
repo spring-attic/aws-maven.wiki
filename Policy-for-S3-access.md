@@ -8,6 +8,7 @@ This policy grants required permissions for accessing S3 via aws-maven wagon:
             `"Effect": "Allow",`
             `"Action": [`
                 `"s3:PutObject",`
+                `"s3:GetObject",`
                 `"s3:ListBucket",`
                 `"s3:GetBucketLocation",`
                 `"s3:PutObjectAcl"`
